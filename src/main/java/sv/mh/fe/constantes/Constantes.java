@@ -4,6 +4,6 @@ public class Constantes {
 
 	
 	public static final String DIRECTORY_UPLOADS = System.getProperty("user.dir")+"/uploads";
-	public static final String DIRECTORY_CERTS= "/opt/certificados";
+	public static final String DIRECTORY_CERTS= "/opt/ObperSoft/certificados";
 	
 }
